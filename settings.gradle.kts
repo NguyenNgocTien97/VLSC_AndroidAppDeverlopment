@@ -22,5 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Lab1_HelloWorld_2500113793"
+rootProject.name = "Lab6_Retrofit_API_2500113793"
 include(":app")
+ 

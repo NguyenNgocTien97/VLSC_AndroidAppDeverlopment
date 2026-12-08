@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">Lab1_HelloWorld_2500113793</string>
+    <string name="app_name">Lab6_Retrofit_API</string>
+    <string name="product_price">$%1$.2f</string>
+    <string name="product_image_desc">Ảnh minh họa sản phẩm %1$s</string>
+    <string name="product_detail_image_desc">Ảnh sản phẩm</string>
+    <string name="error_network_prefix">Lỗi mạng: %1$s</string>
+    <string name="btn_retry">Thử lại</string>
+    <string name="rating_format">★ %1$.1f (%2$d đánh giá)</string>
+    <string name="category_format">Danh mục: %1$s</string>
+    <string name="description_label">Mô tả sản phẩm:</string>
+    <string name="detail_title">Chi tiết sản phẩm</string>
 </resources>
